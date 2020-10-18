@@ -1,4 +1,6 @@
 '''the file i am using this code to pipe into is as follows'''
+
+
 "Gender","Height","Weight"
 "Male",73.847017017515,241.893563180437
 "Male",68.7819040458903,162.310472521300
